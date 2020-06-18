@@ -7,4 +7,4 @@
    * An admin account will be created - login credentials are: 
       * email/username: admin@jobscheduler.com
       * password: P@ssW0rd123
-   * A node representing the master will be created. You will need to manually add the port by editing the node.
+   * Two nodes representing the master and a slave will be created. By default it both will have localhost as their IP and a default port.

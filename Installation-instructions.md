@@ -6,5 +6,5 @@
 2. When first starting the Master:
    * An admin account will be created - login credentials are: 
       * email/username: admin@jobscheduler.com
-      * password: P@ssW0rd123
-   * Two nodes representing the master and a slave will be created. By default it both will have localhost as their IP and a default port.
+      * password (case sensitive): P@ssW0rd123
+   * Two nodes representing the master and a slave will be created. By default both will have localhost as their IP and a default port.

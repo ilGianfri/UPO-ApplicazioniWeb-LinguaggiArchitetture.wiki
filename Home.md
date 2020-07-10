@@ -56,3 +56,6 @@ Il progetto è stato realizzato usando ASP.NET Core & Blazor Server. La soluzion
   - **StartTime**: L'orario di avvio del job
 
 - Le tabelle AspNet[xxx] sono create da ASP.NET Core Identity
+
+## Code map
+![](https://imgur.com/rUEUm7x.jpg)

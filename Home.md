@@ -16,6 +16,9 @@ Questo progetto contiene la logica per il Master. Implementa una web app e delle
 Implementazione dello slave che contiene un set limitato di API per la ricezione di comandi da parte del master (con documentazione all’indirizzo /swagger). Gli indirizzi IP autorizzati sono limitati tramite un middleware che consente solamente indirizzi IP locali.
 
 ## Istruzioni per il setup iniziale
+
+Il progetto contiene un database di test chiamato master.db con tutti i dati già presenti per l'avvio. Sono presenti 2 schedule (1 ogni minuto e uno ogni 5 minuti)
+
 1.	Creare una migrazione (Add-Migration CreateDB) e applicarla al database (Update-Database).
 2.	All’avvio del master:
 - Un account admin verrà creato, le credenziali sono:

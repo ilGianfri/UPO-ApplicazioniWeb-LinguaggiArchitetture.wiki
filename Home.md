@@ -17,7 +17,8 @@ Implementazione dello slave che contiene un set limitato di API per la ricezione
 
 ## Istruzioni per il setup iniziale
 
-Il progetto contiene un database di test chiamato master.db con tutti i dati già presenti per l'avvio. Sono presenti 2 schedule (1 ogni minuto e uno ogni 5 minuti)
+Il progetto contiene un database di test chiamato master.db con tutti i dati già presenti per l'avvio. Sono presenti 2 schedule.
+Se non si vuole usare il database già presente, eliminare il file e seguire le seguenti istruzioni:
 
 1.	Creare una migrazione (Add-Migration CreateDB) e applicarla al database (Update-Database).
 2.	All’avvio del master:

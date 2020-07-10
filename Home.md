@@ -15,8 +15,8 @@ Il progetto è stato realizzato usando ASP.NET Core & Blazor Server. La soluzion
 3.	Effettuare il login tramite le credenziali fornite dopodiché:
  - Creare un gruppo nella pagina “Groups”
  - Aggiungere i nodi esistenti ad un gruppo tramite il tasto “Edit” nella pagina “Nodes”
- - Creare un Job tramite il tasto “Create Job” nella pagina “Jobs”
- -
+ - Creare un Job tramite il tasto “Create Job” nella pagina “Jobs” (è possibile non specificare i valori di parameters e group)
+ - Schedulare l'esecuzione di un Job tramite il tasto "Create Schedules" nella pagina "Schedules"
 
 ## Modello dei dati
 ![](https://imgur.com/bX98DRq.jpg)
@@ -52,3 +52,5 @@ Il progetto è stato realizzato usando ASP.NET Core & Blazor Server. La soluzion
   - **ExitTime**: Informazioni sull'orario di completamento del job
   - **ExitCode**: L'exitcode del job
   - **StartTime**: L'orario di avvio del job
+
+- Le tabelle AspNet[xxx] sono create da ASP.NET Core Identity

@@ -14,6 +14,8 @@ Il progetto è stato realizzato usando ASP.NET Core & Blazor Server. La soluzion
 - Due nodi rappresentanti il master e lo slave verranno creati. Di default entrambi avranno come indirizzo IP localhost e una porta di default. 
 3.	Effettuare il login tramite le credenziali fornite dopodiché:
  - Creare un gruppo nella pagina “Groups”
+
+È possibile gestire gli utenti tramite la pagina "Administration"
  - Aggiungere i nodi esistenti ad un gruppo tramite il tasto “Edit” nella pagina “Nodes”
  - Creare un Job tramite il tasto “Create Job” nella pagina “Jobs” (è possibile non specificare i valori di parameters e group)
  - Schedulare l'esecuzione di un Job tramite il tasto "Create Schedules" nella pagina "Schedules"
